@@ -1,0 +1,29 @@
+# Zig build artifacts
+zig-cache/
+zig-out/
+.zig-cache/
+
+# Build outputs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Test outputs
+/tmp/
+test_*_out.gif
+test_*_new.gif
+test_*_clean.gif
+test_*_fixed.gif
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS-specific
+Thumbs.db
